@@ -1,4 +1,4 @@
-# 🏏 Rapid Fire Cricket Quiz
+# Rapid Fire Cricket Quiz
 
 This is a small cricket quiz project I created using HTML, CSS, and JavaScript. It is a fun quiz where users can test their cricket knowledge by answering random questions within a limited time.
 
